@@ -2,6 +2,8 @@
 
 Client-side chess game review app. Paste a PGN, a raw move list, or a Chess.com link and evaluate every move with Stockfish 19 WASM (lite-single). Moves are classified as Best / Good / Inaccuracy / Mistake / Blunder, with accuracy percentages, a win-probability graph, coach text, and a clickable move list.
 
+![ChessReview Local app screenshot](screenshots/desktop.png)
+
 ## Contents
 
 | Path | What it is |
