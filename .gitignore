@@ -1,0 +1,9 @@
+node_modules/
+android-apk/node_modules/
+android-apk/build/
+android-apk/dist/
+android-apk/keystore/
+android-apk/test/out/
+*.log
+.DS_Store
+Thumbs.db
